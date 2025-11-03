@@ -1,0 +1,13 @@
+[project]
+name = "test-proj"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pymongo>=4.15.3",
+    "ngrok",
+    "fastmcp>=2.12.4",
+    "uvicorn[standard]>=0.37.0",
+    "motor>=3.7.1",
+]

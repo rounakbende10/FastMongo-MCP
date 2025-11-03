@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    /* "MongoDBConnector": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--with",
+        "fastmcp",
+        "fastmcp",
+        "run",
+        "/Users/rounakbende/Desktop/test_proj/main.py"
+      ]
+    }, */
+    "mongoDBConnector2":{
+      "httpUrl":"https://7c9407d2860e.ngrok-free.app/mcp"
+    }
+  }
+}
